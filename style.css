@@ -1,0 +1,68 @@
+h1
+{
+    color: white;
+    font-size: 30px;
+}
+
+body
+{
+    background: gray;
+    text-align: center;
+    min-height: 100vh;
+    font-family: "Comic sans ms";
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
+#tree
+{
+    position: relative;
+    width: fit-content;
+    margin: 15px auto;
+}
+
+#treeImage
+{
+    display: block;
+    width: 600px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing
+{
+    outline: 3px dashed gold;
+}
+
+#tree.placing .gift
+{
+    pointer-events: none;
+}
+
+#hangButton
+{
+    height: 50px;
+    font-family: "Comic sans ms";
+    border-radius: 35%;
+}
+
+.outline
+{
+    background: transparent;
+    color: inherit;
+}
+
+.gift
+{
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover
+{
+    transform: translate(-50%, -50%) scale(1.2);
+}
